@@ -1,0 +1,170 @@
+/* ==========================
+   Google Font
+========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ==========================
+   Global
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+}
+
+.container{
+    width:400px;
+    background:#fff;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+    text-align:center;
+}
+
+h1{
+    margin-bottom:15px;
+    color:#333;
+}
+
+.status{
+    font-size:20px;
+    font-weight:600;
+    margin-bottom:20px;
+    color:#2563eb;
+}
+
+/* ==========================
+   Board
+========================== */
+
+.board{
+    display:grid;
+    grid-template-columns:repeat(3,100px);
+    gap:10px;
+    justify-content:center;
+    margin-bottom:25px;
+}
+
+.cell{
+    width:100px;
+    height:100px;
+    background:#f1f5f9;
+    border-radius:10px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:40px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+    user-select:none;
+}
+
+.cell:hover{
+    background:#dbeafe;
+    transform:scale(1.05);
+}
+
+/* ==========================
+   Button
+========================== */
+
+.buttons{
+    margin-bottom:25px;
+}
+
+button{
+    padding:12px 25px;
+    border:none;
+    background:#2563eb;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    transition:.3s;
+}
+
+button:hover{
+    background:#1d4ed8;
+}
+
+/* ==========================
+   Scoreboard
+========================== */
+
+.scoreboard{
+    display:flex;
+    justify-content:space-between;
+    gap:10px;
+}
+
+.score{
+    flex:1;
+    background:#eff6ff;
+    padding:15px;
+    border-radius:10px;
+    font-weight:600;
+    color:#333;
+}
+
+.score span{
+    display:block;
+    font-size:24px;
+    color:#2563eb;
+    margin-top:8px;
+}
+
+/* ==========================
+   Winning Colors
+========================== */
+
+.cell.x{
+    color:#2563eb;
+}
+
+.cell.o{
+    color:#ef4444;
+}
+
+.winner{
+    background:#22c55e !important;
+    color:#fff !important;
+}
+
+/* ==========================
+   Responsive
+========================== */
+
+@media(max-width:480px){
+
+.container{
+    width:95%;
+    padding:20px;
+}
+
+.board{
+    grid-template-columns:repeat(3,80px);
+}
+
+.cell{
+    width:80px;
+    height:80px;
+    font-size:32px;
+}
+
+.scoreboard{
+    flex-direction:column;
+}
+
+}
